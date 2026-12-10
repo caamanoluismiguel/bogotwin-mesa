@@ -15,8 +15,8 @@ Ciudad Bolívar todavía no tiene maqueta, y Sumapaz (páramo) no entra. El Cent
 
 - Construcciones: Catastro Bogotá (UAECD), corte CONST.gpkg 10.26.
 - Foto, terreno y límites: IDECA, SDP y UAECD.
-- Datos y modelos bajo CC BY 4.0.
-- Sombra de los cerros: Copernicus DEM GLO-30, con su licencia. En Bogotá entera (servida desde gemelo-bogota), el relieve fuera del Distrito también sale de Copernicus. Cada modelo lleva dentro el aviso y la exención de responsabilidad.
+- Datos y modelos bajo CC BY 4.0, salvo lo que sale de Copernicus (abajo). Detalle en [LICENSE](LICENSE).
+- Sombra de los cerros: MDT 2025 (CC BY 4.0) y, fuera del Distrito, Copernicus DEM GLO-30, con su propia licencia, que no es CC BY. En Bogotá entera (servida desde gemelo-bogota), el relieve fuera del Distrito también sale de Copernicus. Cada modelo lleva dentro el aviso y la exención de responsabilidad.
 
 Cada modelo lleva sus créditos completos dentro.
 
